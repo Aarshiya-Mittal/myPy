@@ -32,4 +32,3 @@ def coprime(n):
                 L.remove(j)
     return len(L)
 print(coprime(n))
-    
